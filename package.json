@@ -1,0 +1,31 @@
+{
+  "name": "lms-ai-tools",
+  "version": "1.0.0",
+  "description": "LMS AI-Assisted Tools - Full stack application",
+  "private": true,
+  "scripts": {
+    "install": "npm run install:backend && npm run install:frontend",
+    "install:backend": "cd backend && npm install",
+    "install:frontend": "cd frontend && npm install",
+    "dev": "npm run dev:backend & npm run dev:frontend",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "start": "npm run start:backend & npm run start:frontend",
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "init-db": "cd backend && npm run init-db"
+  },
+  "keywords": [
+    "lms",
+    "ai",
+    "education",
+    "nextjs",
+    "express"
+  ],
+  "author": "Neo Nexor Pvt Ltd",
+  "license": "ISC",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
